@@ -1,10 +1,7 @@
-
 // console.log(a);
 // // let a = 6;
 // // const a = 6;
 // var a = 76;
-
-
 
 // addNum()
 
@@ -40,7 +37,7 @@
 
 // random()
 
-let city = "Delhi"
+let city = "Delhi";
 
 // function printCity() {
 //     console.log(city);
@@ -59,41 +56,34 @@ let city = "Delhi"
 
 // random(printCity)
 
+function outter() {
+  let username = "nishant";
+  function inner() {
+    console.log(username);
+  }
+  return inner;
+}
 
-function outter(){
+const inner = outter();
 
-    let username = "nishant"
-    function inner(){
+let username = "dhruv";
+
+inner();
+
+function fun1() {
+  let username = "nishant";
+
+  function fun2() {
+    function fun3() {
+      function fun4() {
         console.log(username);
+      }
+      fun4;
     }
-    return inner
+
+    fun3();
+  }
+  fun2();
 }
 
-const inner = outter()
-
-let username = "dhruv"
-
-inner()
-
-function fun1(){
-    let username = "nishant"
-
-    function fun2(){
-
-        function fun3(){
-
-            function fun4(){
-                console.log(username);
-            }
-            fun4
-
-        }
-
-        fun3()
-
-    }
-    fun2()
-
-}
-
-fun1()
+fun1();
